@@ -38,7 +38,7 @@ nav a:hover { text-decoration: underline; }
 .go:hover { background: var(--ink); }
 .soft { background: #fff; color: var(--deep); }
 .soft:hover { background: #fff; color: var(--ink); box-shadow: 0 0 0 2px var(--deep); }
-.me { position: relative; justify-self: center; align-self: end; width: min(100%, 350px); margin-top: 104px; border-radius: 999px 999px 0 0; overflow: hidden; background: linear-gradient(#fff, #ddd3f6); padding-top: 34px; }
+.me { position: relative; justify-self: center; align-self: end; width: min(100%, 345px); margin-top: 88px; border-radius: 999px 999px 0 0; overflow: hidden; background: linear-gradient(#fff, #ddd3f6); padding-top: 34px; }
 .me img { width: 100%; }
 .facts { position: relative; display: grid; grid-template-columns: repeat(4, auto); justify-content: space-between; gap: 18px 36px; background: #fff; padding: 26px var(--gutter); border-bottom: 2px solid var(--mint); }
 .facts dt { color: var(--soft); font-size: 1rem; }
@@ -175,7 +175,7 @@ blockquote b { display: block; color: var(--ink); }
   .kit { grid-template-columns: minmax(0, 1fr); }
   .core li:first-child, .core li:last-child { grid-column: span 2; }
   .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .me { width: min(100%, 270px); justify-self: end; }
+  .me { width: min(100%, 290px); justify-self: end; }
   .intro .lead { max-width: 20em; }
 }
 @media (max-width: 760px) {
@@ -185,7 +185,7 @@ blockquote b { display: block; color: var(--ink); }
   .intro { padding: 20px 0 0; }
   thead th { font-size: .9rem; }
   .intro .lead { max-width: none; }
-  .me { justify-self: center; width: 230px; margin-top: 70px; padding-top: 24px; }
+  .me { justify-self: center; width: 260px; margin-top: 70px; padding-top: 24px; }
   .also { padding: 22px; grid-template-columns: minmax(0, 1fr); }
   .brand { flex: 0 0 100%; }
   .hero, article, .photos, .quotes > div, .study.band, .kit { grid-template-columns: minmax(0, 1fr); }
