@@ -183,7 +183,8 @@ blockquote b { display: block; color: var(--ink); }
   nav { gap: 0 15px; padding-block: 12px; font-size: .95rem; }
   nav a:not(.brand) { padding: 4px 0; }
   .intro { padding: 20px 0 0; }
-  thead th { font-size: .9rem; }
+  thead th { font-size: .85rem; }
+  thead td { width: 31%; }
   .intro .lead { max-width: none; }
   .me { justify-self: center; width: 260px; margin-top: 70px; padding-top: 24px; }
   .also { padding: 22px; grid-template-columns: minmax(0, 1fr); }

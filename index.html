@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Md. Ismail Hasan Tanjer | Junior Data Analyst</title>
-<meta name="description" content="Md. Ismail Hasan Tanjer is a junior data analyst working with Python, SQL and Power BI. Four tested machine learning projects, with the tools and code behind each one.">
+<meta name="description" content="Md. Ismail Hasan Tanjer is a junior data analyst working with Python, SQL and Power BI. Five tested machine learning projects, with the tools and code behind each one.">
 <meta property="og:title" content="Md. Ismail Hasan Tanjer | Junior Data Analyst">
-<meta property="og:description" content="Four tested machine learning projects, with the tools and code behind each one.">
+<meta property="og:description" content="Five tested machine learning projects, with the tools and code behind each one.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://tanjerinfo.netlify.app/">
 <meta property="og:image" content="https://tanjerinfo.netlify.app/images/share.jpg">
@@ -49,7 +49,7 @@
 
 <main>
 <section class="band" id="projects">
-  <h2>Four good results, tested twice</h2>
+  <h2>Five good results, tested twice</h2>
   <article>
     <p class="nums"><s>100%</s><b>69.9%</b><span>accuracy</span></p>
     <div>
@@ -59,6 +59,16 @@
       <a href="https://github.com/ismail-hasan-tanjer/loan-default-prediction">Open the loan project</a>
     </div>
     <figure class="wall"><div class="dots" id="dots"></div><figcaption><b id="score">100 of 100 right</b><span id="note">Each dot is one loan in every hundred. Green means the model was right.</span><button id="run" type="button" hidden>Run the harder test</button></figcaption></figure>
+  </article>
+  <article>
+    <p class="nums"><s>8.1%</s><b>6.8%</b><span>of orders late</span></p>
+    <div>
+      <h3>Which orders will arrive late?</h3>
+      <p>I loaded 99,441 real orders into PostgreSQL. The obvious query calls 8.1% of deliveries late, but it counts orders that came on the promised day. The model's riskiest 10% of orders hold 27% of the late ones.</p>
+      <p class="tools">PostgreSQL, Python, scikit-learn, Power BI</p>
+      <a href="https://github.com/ismail-hasan-tanjer/late-delivery-analysis">Open the delivery project</a>
+    </div>
+    <figure><div class="bars"><p style="width:52.9%">Late: 2.27</p><p>On time: 4.29</p></div><figcaption>Average customer review, out of 5</figcaption></figure>
   </article>
   <article>
     <p class="nums"><s>99.3%</s><b>75&ndash;81%</b><span>accuracy</span></p>
@@ -95,9 +105,9 @@
 <section class="band" id="skills">
   <h2>Skills and tools</h2>
   <ul class="core">
-    <li><b>Python</b><span>My main language, used in all four projects with pandas, NumPy and scikit-learn</span></li>
-    <li><b>SQL</b><span>ETL practice on the loan data</span></li>
-    <li><b>Power BI</b><span>Reports for the loan and heart projects</span></li>
+    <li><b>Python</b><span>My main language, used in all five projects with pandas, NumPy and scikit-learn</span></li>
+    <li><b>SQL</b><span>Nine linked PostgreSQL tables and window functions in the delivery project</span></li>
+    <li><b>Power BI</b><span>Reports for the loan, delivery and heart projects</span></li>
     <li><b>Machine learning</b><span>Models tested on data they have never seen</span></li>
   </ul>
   <div class="kit">
@@ -108,27 +118,27 @@
       <li><b>Catching data leakage</b><span>Found the leak behind a perfect 100% score</span></li>
       <li><b>Building and comparing models</b><span>Classification, regression and time series</span></li>
       <li><b>Testing models on unseen data</b><span>New hospitals, new map areas, later dates</span></li>
-      <li><b>Dashboards and data apps</b><span>Two Power BI reports and a Streamlit stock app</span></li>
+      <li><b>Dashboards and data apps</b><span>Three Power BI reports and a Streamlit stock app</span></li>
       <li><b>Explaining results</b><span>A plain written report with the findings and limits</span></li>
       </ul>
     </div>
     <div>
       <h3>Where I used each tool</h3>
       <table>
-        <thead><tr><td></td><th scope="col">Loan</th><th scope="col">Heart</th><th scope="col">House</th><th scope="col">Stock</th></tr></thead>
+        <thead><tr><td></td><th scope="col">Loan</th><th scope="col">Orders</th><th scope="col">Heart</th><th scope="col">House</th><th scope="col">Stock</th></tr></thead>
         <tbody>
-        <tr><th scope="row">Python</th><td><i class="dot"></i><span class="sr">yes</span></td><td><i class="dot"></i><span class="sr">yes</span></td><td><i class="dot"></i><span class="sr">yes</span></td><td><i class="dot"></i><span class="sr">yes</span></td></tr>
-        <tr><th scope="row">pandas, NumPy</th><td><i class="dot"></i><span class="sr">yes</span></td><td><i class="dot"></i><span class="sr">yes</span></td><td><i class="dot"></i><span class="sr">yes</span></td><td><i class="dot"></i><span class="sr">yes</span></td></tr>
-        <tr><th scope="row">scikit-learn</th><td><i class="dot"></i><span class="sr">yes</span></td><td><i class="dot"></i><span class="sr">yes</span></td><td><i class="dot"></i><span class="sr">yes</span></td><td><i class="dot"></i><span class="sr">yes</span></td></tr>
-        <tr><th scope="row">XGBoost</th><td><span class="sr">no</span></td><td><i class="dot"></i><span class="sr">yes</span></td><td><i class="dot"></i><span class="sr">yes</span></td><td><span class="sr">no</span></td></tr>
-        <tr><th scope="row">SQL</th><td><i class="dot"></i><span class="sr">yes</span></td><td><span class="sr">no</span></td><td><span class="sr">no</span></td><td><span class="sr">no</span></td></tr>
-        <tr><th scope="row">PySpark</th><td><i class="dot"></i><span class="sr">yes</span></td><td><i class="dot"></i><span class="sr">yes</span></td><td><span class="sr">no</span></td><td><span class="sr">no</span></td></tr>
-        <tr><th scope="row">Power BI</th><td><i class="dot"></i><span class="sr">yes</span></td><td><i class="dot"></i><span class="sr">yes</span></td><td><span class="sr">no</span></td><td><span class="sr">no</span></td></tr>
-        <tr><th scope="row">Matplotlib</th><td><i class="dot"></i><span class="sr">yes</span></td><td><i class="dot"></i><span class="sr">yes</span></td><td><i class="dot"></i><span class="sr">yes</span></td><td><i class="dot"></i><span class="sr">yes</span></td></tr>
-        <tr><th scope="row">Seaborn</th><td><span class="sr">no</span></td><td><i class="dot"></i><span class="sr">yes</span></td><td><i class="dot"></i><span class="sr">yes</span></td><td><span class="sr">no</span></td></tr>
-        <tr><th scope="row">Plotly</th><td><span class="sr">no</span></td><td><span class="sr">no</span></td><td><span class="sr">no</span></td><td><i class="dot"></i><span class="sr">yes</span></td></tr>
-        <tr><th scope="row">Streamlit</th><td><span class="sr">no</span></td><td><span class="sr">no</span></td><td><span class="sr">no</span></td><td><i class="dot"></i><span class="sr">yes</span></td></tr>
-        <tr><th scope="row">Unit tests</th><td><i class="dot"></i><span class="sr">yes</span></td><td><i class="dot"></i><span class="sr">yes</span></td><td><i class="dot"></i><span class="sr">yes</span></td><td><i class="dot"></i><span class="sr">yes</span></td></tr>
+        <tr><th scope="row">Python</th><td><i class="dot"></i><span class="sr">yes</span></td><td><i class="dot"></i><span class="sr">yes</span></td><td><i class="dot"></i><span class="sr">yes</span></td><td><i class="dot"></i><span class="sr">yes</span></td><td><i class="dot"></i><span class="sr">yes</span></td></tr>
+        <tr><th scope="row">pandas, NumPy</th><td><i class="dot"></i><span class="sr">yes</span></td><td><i class="dot"></i><span class="sr">yes</span></td><td><i class="dot"></i><span class="sr">yes</span></td><td><i class="dot"></i><span class="sr">yes</span></td><td><i class="dot"></i><span class="sr">yes</span></td></tr>
+        <tr><th scope="row">scikit-learn</th><td><i class="dot"></i><span class="sr">yes</span></td><td><i class="dot"></i><span class="sr">yes</span></td><td><i class="dot"></i><span class="sr">yes</span></td><td><i class="dot"></i><span class="sr">yes</span></td><td><i class="dot"></i><span class="sr">yes</span></td></tr>
+        <tr><th scope="row">XGBoost</th><td><span class="sr">no</span></td><td><span class="sr">no</span></td><td><i class="dot"></i><span class="sr">yes</span></td><td><i class="dot"></i><span class="sr">yes</span></td><td><span class="sr">no</span></td></tr>
+        <tr><th scope="row">SQL</th><td><i class="dot"></i><span class="sr">yes</span></td><td><i class="dot"></i><span class="sr">yes</span></td><td><span class="sr">no</span></td><td><span class="sr">no</span></td><td><span class="sr">no</span></td></tr>
+        <tr><th scope="row">PySpark</th><td><i class="dot"></i><span class="sr">yes</span></td><td><span class="sr">no</span></td><td><i class="dot"></i><span class="sr">yes</span></td><td><span class="sr">no</span></td><td><span class="sr">no</span></td></tr>
+        <tr><th scope="row">Power BI</th><td><i class="dot"></i><span class="sr">yes</span></td><td><i class="dot"></i><span class="sr">yes</span></td><td><i class="dot"></i><span class="sr">yes</span></td><td><span class="sr">no</span></td><td><span class="sr">no</span></td></tr>
+        <tr><th scope="row">Matplotlib</th><td><i class="dot"></i><span class="sr">yes</span></td><td><i class="dot"></i><span class="sr">yes</span></td><td><i class="dot"></i><span class="sr">yes</span></td><td><i class="dot"></i><span class="sr">yes</span></td><td><i class="dot"></i><span class="sr">yes</span></td></tr>
+        <tr><th scope="row">Seaborn</th><td><span class="sr">no</span></td><td><span class="sr">no</span></td><td><i class="dot"></i><span class="sr">yes</span></td><td><i class="dot"></i><span class="sr">yes</span></td><td><span class="sr">no</span></td></tr>
+        <tr><th scope="row">Plotly</th><td><span class="sr">no</span></td><td><span class="sr">no</span></td><td><span class="sr">no</span></td><td><span class="sr">no</span></td><td><i class="dot"></i><span class="sr">yes</span></td></tr>
+        <tr><th scope="row">Streamlit</th><td><span class="sr">no</span></td><td><span class="sr">no</span></td><td><span class="sr">no</span></td><td><span class="sr">no</span></td><td><i class="dot"></i><span class="sr">yes</span></td></tr>
+        <tr><th scope="row">Unit tests</th><td><i class="dot"></i><span class="sr">yes</span></td><td><i class="dot"></i><span class="sr">yes</span></td><td><i class="dot"></i><span class="sr">yes</span></td><td><i class="dot"></i><span class="sr">yes</span></td><td><i class="dot"></i><span class="sr">yes</span></td></tr>
         </tbody>
       </table>
     </div>
