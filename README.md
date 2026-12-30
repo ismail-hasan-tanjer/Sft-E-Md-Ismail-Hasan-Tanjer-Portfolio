@@ -25,3 +25,26 @@ Plain HTML, CSS and JavaScript, with no framework and no build step.
 - **Guide:** a small dot answers common questions about me and my work.
 - **Accessibility:** a skip link, image descriptions, and no animation for visitors who ask for reduced motion.
 - **Small screens:** the layout adapts to tablets and phones.
+
+## Files
+
+| File | Purpose |
+|---|---|
+| `index.html` | All the content of the page |
+| `style.css` | Colours, layout and small-screen rules |
+| `script.js` | Bell curve, dot charts, loan test and guide |
+| `images/` | Portrait, certificates and icons |
+
+## Run it
+
+```
+git clone https://github.com/ismail-hasan-tanjer/Sft-E-Md-Ismail-Hasan-Tanjer-Portfolio.git
+cd Sft-E-Md-Ismail-Hasan-Tanjer-Portfolio
+python -m http.server 8000
+```
+
+Then open http://localhost:8000 in a browser. The site itself is hosted on Netlify.
+
+## Contact
+
+[Portfolio](https://tanjerinfo.netlify.app/#contact) · [LinkedIn](https://www.linkedin.com/in/md-ismail-hasan-tanjer/) · [GitHub](https://github.com/ismail-hasan-tanjer)
