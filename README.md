@@ -15,3 +15,13 @@ I'm a junior data analyst growing into data science. I clean data, build models 
 | [Heart disease risk](https://github.com/ismail-hasan-tanjer/heart-risk-prediction) | Accuracy was 99.3% on data that looks synthetic, and 75% to 81% on real patients from hospitals the model had not seen. | Python, scikit-learn, XGBoost, Power BI |
 | [House price](https://github.com/ismail-hasan-tanjer/house-price-prediction) | The typical error rises from $44,853 to $59,341 in areas the model has never seen. | Python, scikit-learn, XGBoost |
 | [Stock price](https://github.com/ismail-hasan-tanjer/stock-market-price-prediction) ([live app](https://tanjer-stock-prediction.streamlit.app)) | Guessing "same as today" beat my price model. Predicting the size of the move worked better, winning 23 of 24 tests. | Python, Streamlit, Plotly, scikit-learn |
+
+## How the site is built
+
+Plain HTML, CSS and JavaScript, with no framework and no build step.
+
+- **Bell curve:** the dots on the first screen are drawn on a canvas and settle into a normal curve.
+- **Loan test:** 100 dots stand for 100 loans. Running the harder test shows which ones the model gets wrong.
+- **Guide:** a small dot answers common questions about me and my work.
+- **Accessibility:** a skip link, image descriptions, and no animation for visitors who ask for reduced motion.
+- **Small screens:** the layout adapts to tablets and phones.
